@@ -1,0 +1,94 @@
+:root { 
+    --yellow: #f9ca24; 
+}
+
+/* ABOUT SECTION MAIN WRAPPER */
+.about {
+    background: #111;
+    padding-left: 36rem;
+    min-height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 5rem;
+}
+
+/* heading */
+.about .heading {
+    font-size: 4rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #fff;
+}
+
+.about .heading span {
+    color: var(--yellow);
+}
+
+/* ROW WRAPPER */
+.about .row {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* INFO BOX */
+.about .info {
+    background: #222;
+    padding: 2rem;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 1000px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .4);
+}
+
+.about .info h3 {
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+.about .info h3 span {
+    color: var(--yellow);
+    font-weight: normal;
+}
+
+/* COUNTER BOX */
+.about .counter {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.about .counter .box {
+    width: 20rem;
+    background: #222;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0,0,0,.4);
+}
+
+.about .counter .box span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--yellow);
+}
+
+.about .counter .box h3 {
+    font-size: 2rem;
+    color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .about {
+        padding-left: 0;
+        padding-top: 10rem;
+    }
+}

@@ -1,0 +1,43 @@
+:root { 
+    --yellow:#f9ca24; 
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 40rem;
+    min-height: 100vh;
+    color: #fff;
+    background: #111;
+}
+
+.home .p-name{
+  font-size: 5rem;
+}
+
+.home .span-name {
+    color: var(--yellow);
+}
+
+.home p {
+    max-width: 50rem;
+    margin-top: 3rem;
+    font-size: 1.8rem;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.home .intro{
+  font-size:3.5rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .home {
+    padding-left: 0;
+    padding-top: 10rem;
+    text-align: center;
+    align-items: center;
+  }
+}
